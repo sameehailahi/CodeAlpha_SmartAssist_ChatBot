@@ -1,0 +1,8 @@
+{
+  "name": "SmartAssist – The Cozy Cup Virtual Assistant",
+  "description": "An AI-powered virtual cafe assistant chatbot for The Cozy Cup, featuring a warm cream and coffee-brown interface with sample menu, pricing, hours, location, and ordering guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
